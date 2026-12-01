@@ -3318,7 +3318,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-router@npm:7.18.3, react-router@npm:^7.15.0":
+"react-router@npm:7.18.3":
   version: 7.18.3
   resolution: "react-router@npm:7.18.3"
   dependencies:
@@ -3331,6 +3331,22 @@ __metadata:
     react-dom:
       optional: true
   checksum: 10c0/77686cad916f8928e6c4aeafe5f8dc26384e84897849ff7d771ddee67af02b788c103503d029ffa442f7bf42aa47b3779440e70fc1aeae90532120fae4036b0f
+  languageName: node
+  linkType: hard
+
+"react-router@npm:^7.18.5":
+  version: 7.18.5
+  resolution: "react-router@npm:7.18.5"
+  dependencies:
+    cookie: "npm:^1.0.1"
+    set-cookie-parser: "npm:^2.6.0"
+  peerDependencies:
+    react: ">=18"
+    react-dom: ">=18"
+  peerDependenciesMeta:
+    react-dom:
+      optional: true
+  checksum: 10c0/dbed9b4d0019873615028e2fe7bf7782ab4f41d9f287595b9a82f4a6d619dc5d3b88449fb3e717282f9f558312f29f88325372a7bb67355472703291607f9280
   languageName: node
   linkType: hard
 
@@ -3915,7 +3931,7 @@ __metadata:
     react: "npm:^19.2.4"
     react-dom: "npm:^19.2.4"
     react-redux: "npm:^9.2.0"
-    react-router: "npm:^7.15.0"
+    react-router: "npm:^7.18.5"
     react-router-dom: "npm:^7.15.0"
     redux-saga: "npm:^1.3.0"
     tailwind-merge: "npm:^3.4.0"
